@@ -1,0 +1,40 @@
+name: todo_notes_app
+description: "ToDo-List: a personal notes management app built with Flutter and SQLite."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ---- Local database (the required embedded database) ----
+  # sqflite provides the SQLite engine used to persist notes on the device.
+  sqflite: ^2.3.3+1
+  # path / path_provider help build the correct database file location on
+  # each platform without hard-coding directories.
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # ---- State management ----
+  # provider is the officially recommended, lightweight way to share the
+  # NoteProvider (ChangeNotifier) across all screens.
+  provider: ^6.1.2
+
+  # ---- Utilities ----
+  # intl is used to format dates in a friendly, locale-aware way.
+  intl: ^0.19.0
+
+  # A nicer app launcher icon (optional, used for a polished release build).
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # The official recommended lint rules for high-quality Flutter code.
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
